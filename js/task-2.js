@@ -26,7 +26,9 @@ const images = [
     alt: 'Lighthouse Coast Sea',
   },
 ];
+
 const list = document.querySelector('.gallery');
+const fragment = document.createDocumentFragment();
 
 images.forEach(image => {
   const newItem = document.createElement('li');
@@ -38,7 +40,7 @@ images.forEach(image => {
   newItem.classList.add('menu-item');
   newItem.append(newImage);
 
-  list.append(newItem);
-
-  console.log(image);
+  fragment.append(newItem);
 });
+
+list.append(fragment);
